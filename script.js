@@ -190,7 +190,7 @@
     const hasDecants = decantVals.length > 0;
     const min = hasDecants ? Math.min(...decantVals) : (Object.values(product.fullSizes || {})[0] || null);
     const desde = hasDecants && min ? `Desde ${formatPrice(min)}. ` : min ? `${formatPrice(min)}. ` : "";
-    const img = product.cardImage ? SITE_URL + product.cardImage : META.ogImage;
+    const img = product.cardImage ? (/^https?:\/\//i.test(product.cardImage) ? product.cardImage : SITE_URL + product.cardImage) : META.ogImage;
     const url = SITE_URL + "?producto=" + product.id;
     setMeta({
       title: `${product.name} · FRAGRANCE OBSESSION`,

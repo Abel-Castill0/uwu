@@ -160,7 +160,7 @@
     { id: 143, name: "Erba Gold", brand: "Xerjoff", category: "nicho", gender: "unisex", notes: "Frutas dulces, bergamota y ámbar: la versión dorada y luminosa de Erba Pura.", description: "Frasco sellado original 100ml. Incluye caja y empaque original. Envío con seguro.", fullSizes: {100:770}, regularPrice: 1100.00, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "sellado", sealedSize: "100ml", featured: false, badge: null, badgeText: "" },
 
     { id: 144, public: false, name: "Narcotic Delight", brand: "Initio", category: "nicho", gender: "unisex", notes: "Cacao, rosa y canela: placer narcótico cálido y seductor.", description: "Frasco sellado original 90ml. Incluye caja y empaque original. Envío con seguro.", fullSizes: {90:860}, regularPrice: 1146.67, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "sellado", sealedSize: "90ml", featured: false, badge: null, badgeText: "" },
-    { id: 145, name: "Paragon", brand: "Initio", category: "nicho", gender: "unisex", notes: "Mango, madera y cuero: el arquetipo dulce y oscuro.", description: "Frasco sellado original 90ml. Incluye caja y empaque original. Envío con seguro.", fullSizes: {90:860}, regularPrice: 1146.67, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "sellado", sealedSize: "90ml", featured: false, badge: null, badgeText: "" },
+    { id: 145, name: "Paragon", brand: "Initio", category: "nicho", gender: "unisex", notes: "Mango, madera y cuero: el arquetipo dulce y oscuro.", description: "Frasco sellado original 90ml. Incluye caja y empaque original. Envío con seguro.", fullSizes: {90:860}, regularPrice: 1146.67, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", fullSoldOut: true, sealed: true, sealedStatus: "sellado", sealedSize: "90ml", featured: false, badge: null, badgeText: "" },
     { id: 146, name: "Dior Homme Sport", brand: "Dior", category: "disenador", gender: "masculino", notes: "Ginger, naranja y cedro: deportivo, fresco y elegante.", description: "Tester original nuevo 125ml. Sin empaque. Envío con seguro.", fullSizes: {125:390}, regularPrice: 520.00, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "tester", sealedSize: "125ml", featured: false, badge: null, badgeText: "" },
     { id: 147, name: "Erba Pura", brand: "Xerjoff", category: "nicho", gender: "unisex", notes: "Frutas dulces, flor de azahar y ámbar: la fruta mágica y luminosa.", description: "Parcial al 99% 100ml. Sin empaque. Envío con seguro.", fullSizes: {100:630}, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "parcial", sealedSize: "100ml", contentPercent: 99, featured: false, badge: null, badgeText: "" },
     { id: 148, name: "Lamar Kajal", brand: "Lamar", category: "nicho", gender: "unisex", notes: "Vainilla, ámbar y especias: cálido, envolvente y sensual.", description: "Parcial con caja al 99% 100ml. Envío con seguro.", fullSizes: {100:650}, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "parcial", sealedSize: "100ml", contentPercent: 99, featured: false, badge: null, badgeText: "" },
@@ -180,6 +180,8 @@
 
 
 
+    { id: 163, name: "Pure Diamond", brand: "The House of Oud", category: "nicho", gender: "unisex", notes: "Pera, incienso, bergamota y pimienta rosa; rosa, jacinto, canela y nuez moscada; sándalo, ámbar gris y almizcle blanco.", description: "Frasco sellado original de 75ml. Una composición luminosa, floral y ambarada. Incluye caja y empaque original. Envío con seguro.", fullSizes: {75:725}, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "sellado", sealedSize: "75ml", featured: false, badge: null, badgeText: "" },
+    { id: 164, name: "Gris Charnel Extrait", brand: "BDK Parfums", category: "nicho", gender: "unisex", notes: "Cardamomo, té negro e higo; iris, ládano y vetiver; pachulí, vainilla, sándalo, cedro y haba tonka.", description: "Frasco sellado original de 100ml. Extrait de Parfum de carácter amaderado y ambarado. Incluye caja y empaque original. Envío con seguro.", fullSizes: {100:875}, decantSizes: {}, fullImage: "", decantImage: "", cardImage: "", sealed: true, sealedStatus: "sellado", sealedSize: "100ml", featured: false, badge: null, badgeText: "" },
   ];
 
   /* ══════════════════════════════════════════════════════════════
@@ -377,9 +379,11 @@
     157: { main: "img/perfumes_optimized/ICHIGO ICHIE 60ML SELLADO.webp", sizes: {} },
     158: { main: "img/perfumes_optimized/DOPAMINE 75ML SELLADO.webp", sizes: {} },
     159: { main: "img/perfumes_optimized/PERSEUS.webp", sizes: { "5_premium": "img/perfumes_optimized/PERSEUS decant premium 5ml.webp", "10_premium": "img/perfumes_optimized/PERSEUS decant premium 10 ml.webp", "30": "img/perfumes_optimized/PERSEUS 30ml.webp" } },
-    160: { main: "img/perfumes_optimized/SEDLEY.webp", sizes: {} },
+    160: { main: "https://ae.parfums-de-marly.com/cdn/shop/files/2207_MARLY_SEDLEY_125ml_2.jpg?v=1687767112&width=1000", sizes: {} },
     161: { main: "img/perfumes_optimized/VALERO.webp", sizes: {} },
     162: { main: "img/perfumes_optimized/VALERO 100ML SELLADO.webp", sizes: {} },
+    163: { main: "img/perfumes_optimized/PURE DIAMOND 75ML SELLADO.webp", sizes: {} },
+    164: { main: "img/perfumes_optimized/GRIS CHARNEL EXTRAIT 100ML SELLADO.webp", sizes: {} },
 
   };
   Object.entries(w.FO_PRODUCT_IMAGES).forEach(([id, imgs]) => {
