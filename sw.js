@@ -6,8 +6,8 @@
  * OJO: si algún día se vuelve a cache-first para assets, CADA deploy
  * DEBE bumpear VERSION o los clientes se quedan con código viejo.
  */
-const RELEASE = "20261205a";
-const VERSION = "fo-v96-sealed-catalog";
+const RELEASE = "20261205b";
+const VERSION = "fo-v97-catalog-notes";
 const CORE_CACHE = `core-${VERSION}`;
 const IMG_CACHE = `img-${VERSION}`;
 const FONT_CACHE = `font-${VERSION}`;
